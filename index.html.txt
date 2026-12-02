@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+    <!-- Header and Navigation -->
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <img src="images/profile.jpg"
+             alt="Abhijeet Singh"
+             class="profile-img">
+
+        <p>
+            Hello! My name is Abhijeet Singh.
+            I am learning web development and this is my
+            first portfolio website.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <table>
+            <tr>
+                <th>Skill</th>
+                <th>Level</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>Beginner</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Beginner</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Learning</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-card">
+            <h3>Project 1</h3>
+            <p>A simple HTML &amp; CSS webpage.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Project 2</h3>
+            <p>Another awesome mini project.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me:7905107836</h2>
+
+        <form action="#" method="post">
+
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name"
+                       placeholder="Abhijeet singh" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                       placeholder="abhijeetsingh@gmail.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message"
+                          placeholder="Write your message"
+                          rows="4" required></textarea>
+            </div>
+
+            <button type="submit">Send</button>
+
+        </form>
+    </section>
+
+    <!-- Back to Top -->
+    <div class="back-to-top">
+        <a href="#top">↑ Back to Top</a>
+    </div>
+
+</body>
+</html>
